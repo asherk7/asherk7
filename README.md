@@ -1,13 +1,13 @@
 ### 👋 Hi, I'm Asher Khan
-- 🔧 Software Engineer focused on ML systems and LLMs, making models faster, smaller, and cheaper to run
+- 🔬 Currently doing a PhD in ML at [Queen's University](https://www.queensu.ca/)
+- 🧠 Interests: agents, robot learning, VLAs, mechanistic interpretability, AI safety
+- 🔧 Previously: production ML at Ericsson and agent infrastructure at MiMinions
 - 🎓 BEng Software Engineering, [McMaster University](https://www.mcmaster.ca/) (*summa cum laude*)
-- 🔬 Currently doing AI research at [Algoverse](https://algoverseairesearch.org/)
-- 🧠 Foundations across CV, multimodal, and deep learning
 
 ### 🌱 Let's Connect
 - 💼 [LinkedIn](https://www.linkedin.com/in/asher-khan13/)
 - 💻 [Website](https://asherkhan.ca)
-- 📬 Reach out via email: `masherk03[at]outlook[dot]com`
+- 📬 Reach out via email: `masherk03[at]gmail[dot]com`
 
 ### Preferred Tools and Technologies:
 ![Python](https://img.shields.io/badge/Python-%233776AB.svg?style=for-the-badge&logo=python&logoColor=white)
@@ -20,6 +20,6 @@
 
 ### 📊 GitHub Stats
 <p align="center">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=asherk7&layout=compact&theme=gotham&langs_count=8&hide=Jupyter%20Notebook" />
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=asherk7&theme=gotham&count_private=true&show_icons=true&include_all_commits=true" />
+  <img width="48%" src="./profile/top-langs.svg" />
+  <img width="48%" src="./profile/stats.svg" />
 </p>
